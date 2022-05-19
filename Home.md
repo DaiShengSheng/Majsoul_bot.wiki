@@ -106,8 +106,8 @@ pip install -r requirements.txt
 * 计划加入卡池(新建文件夹)以及三麻查询功能
 
 ## | 感谢
-[Mrs4s / go-cqhttp](https://github.com/Mrs4s/go-cqhttp) ：cqhttp的golang实现，轻量、原生跨平台.  
-[Ice-Cirno / HoshinoBot](https://github.com/Ice-Cirno/HoshinoBot) ：绝赞的QQ机器人HoshinoBot.
-[SAPikachu / amae-koromo](https://github.com/SAPikachu/amae-koromo) ：雀魂牌谱屋！本插件查询功能API来源于此.
-[yuyumoko / mahjong-hand-guess](https://github.com/yuyumoko/mahjong-hand-guess) ：麻兜功能小游戏.
+- [Mrs4s / go-cqhttp](https://github.com/Mrs4s/go-cqhttp) ：cqhttp的golang实现，轻量、原生跨平台.  
+- [Ice-Cirno / HoshinoBot](https://github.com/Ice-Cirno/HoshinoBot) ：绝赞的QQ机器人HoshinoBot.  
+- [SAPikachu / amae-koromo](https://github.com/SAPikachu/amae-koromo) ：雀魂牌谱屋！本插件查询功能API来源于此.  
+- [yuyumoko / mahjong-hand-guess](https://github.com/yuyumoko/mahjong-hand-guess) ：麻兜功能小游戏.  
 
